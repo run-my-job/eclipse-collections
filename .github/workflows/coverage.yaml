@@ -16,7 +16,7 @@ jobs:
         os: [ubuntu-latest]
         java-version: [17]
 
-    runs-on: ${{ matrix.os }}
+    runs-on: puzl-ubuntu-latest
 
     env:
       JAVA_VERSION: ${{ matrix.java-version }}
